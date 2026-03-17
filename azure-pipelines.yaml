@@ -1,5 +1,7 @@
-trigger:
-- main
+trigger: none
+
+pool:
+  name: projectpool
 
 variables:
   imageName: iris-app
